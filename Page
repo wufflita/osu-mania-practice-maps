@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>osu!mania Practice Maps</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f1117;
+  color: #eaeaf0;
+}
+
+header {
+  padding: 20px;
+  background: #161a23;
+  border-bottom: 2px solid #ff66aa;
+}
+
+h1 {
+  margin: 0;
+  color: #ff66aa;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin-right: 15px;
+  color: #cfcfe6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff66aa;
+}
+
+section {
+  padding: 25px;
+}
+
+h2 {
+  color: #ff88bb;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #2a2f3a;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #1c2030;
+  color: #ff88bb;
+}
+
+tr:nth-child(even) {
+  background: #141824;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #161a23;
+  color: #888;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>osu!mania practice maps</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#maps">Maps</a>
+    <a href="#patterns">Patterns</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Practice-focused osu!mania map recommendations.<br>
+    Focused on patterns, density and real difficulty instead of SR.
+  </p>
+</section>
+
+<section id="maps">
+  <h2>Map Recommendations</h2>
+
+  <table>
+    <tr>
+      <th>Song</th>
+      <th>Pattern</th>
+      <th>Sub-pattern</th>
+      <th>Density</th>
+      <th>BPM</th>
+      <th>Length</th>
+      <th>Notes</th>
+    </tr>
+
+    <tr>
+      <td>Memento (Re:Zero)</td>
+      <td>Jack</td>
+      <td>Chordjack / Stamina / Anchor</td>
+      <td>Mid / High</td>
+      <td>113–163</td>
+      <td>4:00</td>
+      <td>Good stamina jack control map</td>
+    </tr>
+
+  </table>
+</section>
+
+<section id="patterns">
+  <h2>Pattern Categories</h2>
+  <ul>
+    <li><b>Jack:</b> chordjack, quadjack, anchor, speedjack, stamina jack</li>
+    <li><b>Stamina:</b> jumpstream, handstream, quadstream</li>
+    <li><b>Speed:</b> dumpstreams, lightspeed, densespeed</li>
+    <li><b>Tech:</b> mixed patterns (dumptech)</li>
+  </ul>
+</section>
+
+<footer>
+  osu!mania practice project • by Wufflita
+</footer>
+
+</body>
+</html>
